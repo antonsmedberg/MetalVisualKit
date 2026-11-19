@@ -1,0 +1,37 @@
+line-length = 120
+target-version = "py314"
+
+[lint]
+select = [
+  "E", "F", "W", "B", "N", "UP", "SIM", "C4", "PIE", "RET", "PTH",
+  "ERA001", "FIX001", "FIX002",
+  "T10", "T20",
+  "BLE001", "E722", "S110", "S112", "TRY203", "TRY400",
+  "C901", "PLR0911", "PLR0912", "PLR0913", "PLR0915", "PLR0917",
+  "ARG001", "ARG002",
+  "RUF100", "PGH003", "PGH004",
+]
+ignore = ["SIM105"]
+
+[lint.mccabe]
+max-complexity = 10
+
+[lint.pylint]
+max-args = 5
+max-positional-args = 5
+max-branches = 12
+max-returns = 6
+max-statements = 50
+
+[lint.flake8-bandit]
+check-typed-exception = true
+
+[lint.per-file-ignores]
+"**/test_*.py" = ["PLR0913", "ARG001"]
+"**/*_test.py" = ["PLR0913", "ARG001"]
+"scripts/**" = ["T201"]
+"tools/**" = ["T201"]
+"bin/**" = ["T201"]
+
+[format]
+quote-style = "double"

@@ -1,0 +1,836 @@
+{
+ "ruff": [
+  [
+   "Scripts/check-media.py",
+   "42650e9b0691",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/check-media.py",
+   "b25640a7616f",
+   "PLR0915 Too many statements (# > #)"
+  ],
+  [
+   "Scripts/check-shader-safety.py",
+   "2092da93ac2c",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/check-shader-safety.py",
+   "59e08140cb03",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/check-shader-safety.py",
+   "60c0a6b4beb7",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/check-shader-safety.py",
+   "7000a36e8e38",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "27b6463179dc",
+   "PLR0911 Too many return statements (# > #)"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "32ebb1abcc1c",
+   "UP034 Avoid extraneous parentheses"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "32ebb1abcc1c",
+   "UP034 Avoid extraneous parentheses"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "6d9733f376ba",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "6d9733f376ba",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "6d9733f376ba",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "6d9733f376ba",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/check-xcode-integration.py",
+   "3759fd2adcb0",
+   "C901 `main` is too complex (# > #)"
+  ],
+  [
+   "Scripts/check-xcode-integration.py",
+   "b67d62cb754d",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/check-xcode-integration.py",
+   "bfe724566fe1",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/lint/scan.py",
+   "162911784683",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/lint/scan.py",
+   "4994a89e8209",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/lint/scan.py",
+   "f2ed52bafdf2",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/select-ios-simulator.py",
+   "6d9733f376ba",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/select-ios-simulator.py",
+   "6fe8977f7198",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/select-ios-simulator.py",
+   "77ac3b21ec77",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/select-ios-simulator.py",
+   "930a84081747",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/select-ios-simulator.py",
+   "c5c5ebcd9902",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/select-ios-simulator.py",
+   "d6631aa9d9cb",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/test-simulator-selection.py",
+   "136a41014364",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/test-simulator-selection.py",
+   "58cfbe97f3c7",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/test-simulator-selection.py",
+   "5ed259a7a726",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/test-simulator-selection.py",
+   "7df559105f8b",
+   "T201 `print` found"
+  ],
+  [
+   "Scripts/test-simulator-selection.py",
+   "9144abf4cfa2",
+   "T201 `print` found"
+  ]
+ ],
+ "scan": [
+  [
+   "Scripts/check-media.py",
+   "b1a9209ab184",
+   "doc: \"\"\"Validate committed README media and the example-app icon contract.\"\"\""
+  ],
+  [
+   "Scripts/check-shader-safety.py",
+   "40954e88a85a",
+   "doc: \"\"\"Reject statically detectable unsafe shader math.\"\"\""
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "09dcf9e26355",
+   "comment: # Source loading"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "1e18fafa6062",
+   "comment: # Entry point"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "334359b90efe",
+   "comment: #"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "44f9ade5da2b",
+   "comment: # package. float3 deliberately occupies # bytes rather than # in an aligned"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "50c83aefdc76",
+   "comment: # GPU layout model"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5ac0fdbb0e6d",
+   "comment: # Layout calculation"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "5c4688e3c1ee",
+   "comment: # ---------------------------------------------------------------------------"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "747b03dc27d7",
+   "comment: # Swift struct name"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "8960488ad409",
+   "comment: # Swift SIMD storage matches these layouts for the types mirrored by this"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "8c519cf7f281",
+   "comment: # (size, alignment) according to the Metal Shading Language layout rules."
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "997558b87d89",
+   "comment: # Test assertion validation"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "ab4261d637c8",
+   "comment: # Swift / Metal parsing"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "b6d267efe80a",
+   "doc: \"\"\""
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "b6d267efe80a",
+   "doc: \"\"\""
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "b6d267efe80a",
+   "doc: \"\"\""
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "ecd236756436",
+   "comment: # Validation"
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "f10b125fc353",
+   "comment: # struct, and float3x3 consists of three #-byte-aligned columns."
+  ],
+  [
+   "Scripts/check-struct-parity.py",
+   "ff11c801ade2",
+   "doc: \"\"\"Read and concatenate every matching source file below root.\"\"\""
+  ],
+  [
+   "Scripts/check-xcode-integration.py",
+   "0b7b70dae91b",
+   "doc: \"\"\"Validate the committed Xcode entry point for the package demo."
+  ],
+  [
+   "Scripts/select-ios-simulator.py",
+   "29caec65b39a",
+   "doc: \"\"\"Prefer Pro, then Pro Max, then anything; break ties by model number.\"\"\""
+  ],
+  [
+   "Scripts/select-ios-simulator.py",
+   "7c12d97965a8",
+   "doc: \"\"\"Order runtimes by version, so iOS #.# beats iOS #.# rather than losing"
+  ],
+  [
+   "Scripts/select-ios-simulator.py",
+   "b6d267efe80a",
+   "doc: \"\"\""
+  ],
+  [
+   "Scripts/test-media-check.py",
+   "61497c0f86c7",
+   "doc: \"\"\"Regression tests for the standard-library PNG media validator.\"\"\""
+  ],
+  [
+   "Scripts/test-simulator-selection.py",
+   "06ae05367060",
+   "comment: # iOS-#-#, so CI would silently target an ancient runtime."
+  ],
+  [
+   "Scripts/test-simulator-selection.py",
+   "1067acfeae46",
+   "comment: # The bug this guards against: a plain string sort puts iOS-#-# above"
+  ],
+  [
+   "Scripts/test-simulator-selection.py",
+   "b6d267efe80a",
+   "doc: \"\"\""
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "03cc2f764ed6",
+   "comment: // MARK: - Noise"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "06a216c9d3d7",
+   "comment: // MARK: - Compute: physics"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "11bda881119f",
+   "doc: /// stride #, align #"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "1672ebf7fe7d",
+   "comment: // keeps curl secondary and prevents neighbouring slots sharing a noise cell."
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "268a0e81e451",
+   "comment: // Semi-implicit Euler is stable for the clamped timestep used by the renderer."
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "3091e3e31c54",
+   "comment: // MARK: - Render"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "31d2a09a7db0",
+   "comment: // Completion burst — radial fling, amplitude decayed CPU-side"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "370ab275df76",
+   "comment: //  MetalVisualKit"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "478e294ce2b6",
+   "comment: // fixed angular slot on the ring, #..2π"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "54ec19f08d79",
+   "comment: //  One compute pass updates the particles, then one draw call renders them as"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "5ca43ecab933",
+   "comment: // Magnetic touch repulsion"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "5e94a08a3e0a",
+   "comment: //  ParticleShaders.metal"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "6153a4671b9b",
+   "comment: // stable per-particle seed, #..#"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "657bd342a7ae",
+   "comment: // Coherent waves provide the ring structure. The hashed stable variation"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "6772bdecbc8c",
+   "comment: // MARK: - Shared types (mirrored in ParticleLoaderRenderer.swift)"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "89cb331688db",
+   "comment: // base point size in pixels"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "9fb48049409f",
+   "comment: //  premultiplied point sprites. The renderer chooses additive blending for dark"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "ba68625269f4",
+   "comment: //  GPU particle progress loader."
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "c0820c697b39",
+   "comment: // pixels per second"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "d0aaa601e687",
+   "doc: /// Central differences over a small fraction of one noise cell."
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "df8f5e8bca6e",
+   "comment: // pixels, drawable space"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "e6195732710e",
+   "comment: // brightness, driven by fill state"
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "eacedb40bcab",
+   "comment: //  surfaces and source-over for light ones. Shared layouts mirror Swift."
+  ],
+  [
+   "Sources/MetalVisualKit/ParticleLoader/ParticleShaders.metal",
+   "fdba7cc82ffe",
+   "comment: // MARK: - Palette"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "04a69450703f",
+   "doc: /// intentionally stays separate from the calmer showcase demo palette."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "10e39f66f60e",
+   "comment: //  confidence and depth information remain aligned to the same AR frame."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "13c25dcb7f61",
+   "comment: //  Live depth points are unprojected entirely on the GPU. Camera colour,"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "148177e25a74",
+   "comment: // The distribution remains deterministic and uniform. Small independent"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "1c31b7e3dac0",
+   "doc: /// Traffic-light reading of ARKit confidence levels."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "1f1d071849a1",
+   "doc: /// stride #, align #"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "23c9876058dc",
+   "comment: // MARK: - Hash"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "2461e49a1911",
+   "comment: // appearance of a single sine wave while keeping the silhouette stable."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "267e3d06f2b2",
+   "comment: // A restrained horizontal band communicates scanning without introducing"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "2a03faee8587",
+   "comment: //  PointCloudShaders.metal"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "2a99e8a62ae2",
+   "comment: // MARK: - Live LiDAR Vertex Shader"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "2c1de1650df7",
+   "comment: // MARK: - Constants"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "2ee243d4e583",
+   "doc: /// stride #, align #"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "2f4d3e7877f9",
+   "comment: // MARK: - Shared Types"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "370ab275df76",
+   "comment: //  MetalVisualKit"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "3973a73493c4",
+   "comment: // perfectly mathematical surface."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "4070daad829f",
+   "comment: // Depth-map pixel"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "49f2169ca644",
+   "comment: // MARK: - Camera Colour"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "501225b94b2d",
+   "comment: // MARK: - Spatial Demo Palette"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "565d81880c03",
+   "doc: /// ARKit captures full-range ITU-R BT.# values, so video-range scaling must"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "57eb08e56095",
+   "comment: // Projection -------------------------------------------------------------"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "58327f704a8c",
+   "comment: // Lighting ---------------------------------------------------------------"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "5851f0464b83",
+   "comment: // preserving the spherical silhouette."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "58de6a5f8d1a",
+   "comment: //  Live LiDAR point-cloud rendering and the procedural spatial scanning orb."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "5a3e1c5b2447",
+   "comment: // Demo colour ------------------------------------------------------------"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "64518f343d42",
+   "comment: // angular perturbations suppress visible raster/grid moiré while"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "67b40c5c9580",
+   "doc: /// Full-range YCbCr to RGB."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "684e71d03838",
+   "comment: // Slow global rotation --------------------------------------------------"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "6eaaa7b0374d",
+   "comment: // A very sparse set of slightly brighter points prevents the shell from"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "6f8c74ce584b",
+   "comment: // Two low-amplitude harmonics avoid the repetitive \"breathing sphere\""
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "723844284a83",
+   "comment: // MARK: - Spatial Scanning Orb"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "732c4e971163",
+   "doc: ///"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "732c4e971163",
+   "doc: ///"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "732c4e971163",
+   "doc: ///"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "77678af71d19",
+   "comment: // looking perfectly uniform without adding random temporal flicker."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "791c2295ae9a",
+   "doc: /// Calmer showcase palette used only by the procedural demo."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "82bd4e4ec2b8",
+   "doc: /// not be applied here."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "8b53ed31a07e",
+   "comment: // MARK: - Shared Point Sprite"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "8ce8d0cd0a87",
+   "comment: //  by GPUDataLayoutTests plus Scripts/check-struct-parity.py."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "8d58eed337ee",
+   "doc: /// spatial and technical without turning it into a diagnostic heat map."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "8fefd976d0e2",
+   "comment: //  Struct layouts are mirrored by hand in PointCloudTypes.swift and validated"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "907130e2fa8b",
+   "comment: // MARK: - Live Palettes"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "a2c2339691fc",
+   "comment: //"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "a7677cd63b19",
+   "comment: // alpha, otherwise they could occlude particles behind them."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "b63a77f0691c",
+   "doc: /// Live near-to-far diagnostic gradient."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "bde07d9b2ad4",
+   "comment: // Soft blue rim gives the sphere separation from the dark background."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "c54f4e036f11",
+   "comment: // Tiny shell variation gives the cloud physical depth rather than a"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "c600726b5992",
+   "comment: // Organic spatial surface -----------------------------------------------"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "d63050223ff4",
+   "comment: // Spatial scan band ------------------------------------------------------"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "d795fb485adc",
+   "comment: // Soft circular body."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "dbdf6f96a2dc",
+   "comment: // a hard neon laser line."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "e2d5d1961c3f",
+   "doc: /// Deep navy → electric blue → cyan → restrained violet keeps the preview"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "e2ee4cb6792a",
+   "comment: // Point-size variation keeps the surface from reading as a repeated grid."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "ec0542a26ae1",
+   "comment: // fragments therefore need to be discarded rather than merely given zero"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "f1791e9816d3",
+   "doc: /// The stronger violet/coral endpoint remains useful for depth inspection and"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "f392fc8c051a",
+   "comment: // Blending is enabled while the depth buffer still writes. Invisible"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "f62bb43c9c44",
+   "comment: // Fibonacci sphere -------------------------------------------------------"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "faa3e7d8c5ff",
+   "comment: // without requiring a bloom pass or additional render target."
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "fc686962a04c",
+   "comment: // Small bright centre gives each point a more precise scan/sensor quality"
+  ],
+  [
+   "Sources/MetalVisualKit/PointCloud/PointCloudShaders.metal",
+   "ff75dd64bdba",
+   "comment: // Scan-band highlight."
+  ]
+ ]
+}
