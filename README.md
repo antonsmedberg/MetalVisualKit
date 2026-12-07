@@ -12,17 +12,14 @@ both exposed as SwiftUI views.
 
 > **Pre-release.** Xcode 26.6 builds the package, the current test suite, the
 > example app and its DocC archive. The loader below ran in an iOS 26.5 simulator.
-> The project owner has exercised live LiDAR on compatible hardware; the updated
-> portrait transform still needs a fresh device regression pass. Nothing is
-> tagged; see [CHANGELOG](CHANGELOG.md).
+> I have run live LiDAR on compatible hardware. The updated portrait transform
+> still needs a fresh device regression pass. Nothing is tagged; see
+> [CHANGELOG](CHANGELOG.md).
 
 <p align="center">
   <img src="Media/loader-simulator.png" width="320" alt="MetalVisualKit particle loader running in the iOS simulator">
 </p>
 <p align="center"><sub>Verified simulator build; the image is not a LiDAR hardware claim.</sub></p>
-
-<!-- Media/particle-loader.gif and Media/point-cloud.gif go here once recorded
-     on device. See Media/README.md. Broken image links are worse than none. -->
 
 ## Why I built it
 
@@ -217,7 +214,8 @@ identifies its colour mode.
   uses `glassEffect` behind an iOS 26 availability check.
 - CI currently builds with Xcode 26.6 and the iOS 26 SDK. Older compatible Xcode
   versions are not part of the tested matrix.
-- Swift 5 language mode by default. See *Swift 6 migration* below.
+- Swift 6 language mode for the library and its tests, so strict concurrency
+  checking is on.
 - Live depth requires a device with a LiDAR scanner. Without one, and in the
   simulator, `LiDARPointCloudView` falls back to a procedural Fibonacci-sphere
   cloud, so previews and the demo app still show something real.
@@ -226,26 +224,19 @@ identifies its colour mode.
   enables bounded pinch zoom.
 - The host app must declare `NSCameraUsageDescription` for live mode.
 
-## Swift 6 migration
+## Swift 6
 
-The package uses the Swift 6 toolchain with Swift 5 language mode configured.
-The remaining migration work sits around framework callbacks such as
-`MTKViewDelegate` and Metal command-buffer completion handlers.
-
-CI runs a non-blocking lane that rewrites `.swiftLanguageMode(.v5)` to `.v6` in
-its disposable checkout, then builds with `SWIFT_STRICT_CONCURRENCY=complete`.
-`make swift6` performs the same build in a disposable local copy, leaving the
-working manifest untouched.
-When the advisory build has no concurrency diagnostics, change
-`.swiftLanguageMode(.v5)` to `.v6` in `Package.swift`.
+The library and its tests build in Swift 6 language mode, set per target in
+`Package.swift`. `make swift6` builds with complete strict concurrency checking
+and treats warnings as errors.
 
 ## Known limitations
 
-- **Live LiDAR has been exercised by the project owner on a compatible device.**
-  That pass exposed an incorrect portrait transform; this branch aligns
-  `localToWorld` with ARKit's oriented view matrix. Portrait, both landscapes,
-  camera-to-depth registration, thermals and sustained frame time still need a
-  fresh physical-device regression pass before release.
+- **I have run live LiDAR on a compatible device.** That pass exposed an
+  incorrect portrait transform, and `localToWorld` now follows ARKit's oriented
+  view matrix. Portrait, both landscapes, camera-to-depth registration,
+  thermals and sustained frame time still need a fresh physical-device
+  regression pass before release.
 - **Uniform struct layouts are mirrored by hand** between Swift and MSL. Editing
   one side without the other produces a visual glitch rather than a crash.
   `Scripts/check-struct-parity.py` compares the two declarations directly and

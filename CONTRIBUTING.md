@@ -55,8 +55,8 @@ When working on rendering code:
   without reproducible hardware evidence;
 - keep procedural orbit opt-in so package gestures do not compete with host
   views;
-- treat Swift 6 language mode as ongoing migration work. The package deliberately
-  defaults to Swift 5 language mode under the Swift 6 toolchain.
+- keep the library and tests in Swift 6 language mode; `make swift6` must pass
+  with warnings as errors.
 
 ## Verify locally
 
