@@ -6,11 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
-Nothing is tagged yet. Xcode 26.6 builds the package, current test suite, example
-app and DocC archive; both package components also render in an iOS 26.5 simulator.
-The project owner has exercised live LiDAR on compatible hardware; the current
-orientation and performance changes still need a fresh device regression pass, so
-there is no release to claim yet.
+## [0.1.0-beta.1] - 2026-12-09
+
+The first pre-release. Xcode 26.6 builds the package, the test suite, the example
+app and the DocC archive, and both package components render in an iOS 26.5
+simulator. I have run live LiDAR on compatible hardware. The current orientation
+and performance changes still need a fresh device regression pass before 0.1.0.
 
 ### Added — Spatial Scan experience
 

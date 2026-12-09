@@ -13,8 +13,9 @@ both exposed as SwiftUI views.
 > **Pre-release.** Xcode 26.6 builds the package, the current test suite, the
 > example app and its DocC archive. The loader below ran in an iOS 26.5 simulator.
 > I have run live LiDAR on compatible hardware. The updated portrait transform
-> still needs a fresh device regression pass. Nothing is tagged; see
-> [CHANGELOG](CHANGELOG.md).
+> still needs a fresh device regression pass. The first pre-release is
+> [v0.1.0-beta.1](https://github.com/antonsmedberg/MetalVisualKit/releases/tag/v0.1.0-beta.1);
+> see [CHANGELOG](CHANGELOG.md).
 
 <p align="center">
   <img src="Media/loader-simulator.png" width="320" alt="MetalVisualKit particle loader running in the iOS simulator">
