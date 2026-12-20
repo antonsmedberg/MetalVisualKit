@@ -49,9 +49,15 @@ Planned work:
 
 RoomPlan and scene reconstruction can coexist: RoomPlan supplies parametric structure while ARKit mesh anchors supply denser display geometry.
 
-An anisotropic surfel renderer is a separate live-visualization phase rather than
-a substitute for RoomPlan or mesh reconstruction. Its reviewed integration and
-measurement gates are defined in [SURFEL-MVP.md](SURFEL-MVP.md).
+## Surfel rendering
+
+The proposed renderer would draw small, oriented surface patches at the
+depth samples. This would change how the live depth frame looks. Capturing
+a room or building a mesh would still require the steps above.
+
+Keep the point renderer as the baseline. Compare camera alignment, frame
+time, memory and thermal behaviour on the same LiDAR device before choosing
+a default. The [release gate](#release-gate) applies to both paths.
 
 ## ML policy
 
@@ -83,7 +89,7 @@ Any adaptive policy must be deterministic, bounded, documented and covered by pu
 
 ## Release gate
 
-A first tag remains blocked until:
+Before a stable release, check that:
 
 - package, tests, example app and DocC build from a clean clone;
 - live LiDAR orientation and camera registration pass on physical hardware;
